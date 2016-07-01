@@ -109,8 +109,8 @@ Parameter | Description | Required?
 --- | --- | ---
 ```token``` | The account's authentication token | Yes.
 ```institution``` | Slur of a supported institution | Yes.
-```username``` | The user's e-mail address | Yes.
-```password``` | The user's password | Yes.
+```username``` | *Institution specific interpretation* | Yes.
+```password``` | *Institution specific interpretation* | Yes.
 
 ---
 
