@@ -6,8 +6,8 @@
 - [Delete an existing account](#delete-an-existing-account)
 - [Log in to a registered account](#log-in-to-a-registered-account)
 - [Add a user to an account](#add-a-user-to-an-account)
-- [Update a user of an account](#update-a-user-of-account)
-- [Delete a user from an account](#delete-a-user-from-account)
+- [Update a user of an account](#update-a-user-of-an-account)
+- [Delete a user from an account](#delete-a-user-from-an-account)
 
 ### Balance and transactions
 - [Get user's credit](#get-users-credit)
